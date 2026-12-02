@@ -130,9 +130,13 @@ _Two to four screenshots or GIFs go here before submission: the pledge screen, a
 
 ## Status
 
-- [ ] Anchor program: pledge, break, attest, claim, cohort pools
-- [ ] Keeper: Coingecko poller, three-observation rule, outcome-only attestation
-- [ ] Siren: agent loop with per-number grounding check and intensity levels
+- [x] Anchor program skeleton: create_cohort, pledge, break_pledge, attest_reached, claim, exit_hard_date, record_siren_attempt, set_siren_intensity
+- [x] Cohort math pinned to the worked example above by tests (`pnpm test`)
+- [ ] Program integration tests on a local validator
+- [x] Keeper: three-observation rule and outcome-only observation hash
+- [ ] Keeper: cohort discovery and attestation submission
+- [x] Siren: per-number grounding check (a draft with an unsourced figure is dropped)
+- [ ] Siren: model call, scheduling by intensity, delivery
 - [ ] Web app: pledge flow, cohort pages, share cards
 - [ ] Blinks: pledge and share actions
 - [ ] Telegram delivery for Siren messages

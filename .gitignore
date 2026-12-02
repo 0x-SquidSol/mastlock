@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.keypair.json
+keypairs/
+
+# node
+node_modules/
+dist/
+.next/
+*.tsbuildinfo
+.turbo/
+
+# rust / anchor
+target/
+.anchor/
+test-ledger/
+
+# misc
+.DS_Store
+coverage/
